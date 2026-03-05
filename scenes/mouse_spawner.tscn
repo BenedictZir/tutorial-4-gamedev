@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://dwn43kt1eyh13"]
+
+[ext_resource type="Script" uid="uid://iekhkny5xv6a" path="res://scenes/mouse_spawner.gd" id="1_5ipi4"]
+[ext_resource type="PackedScene" uid="uid://igqdvjngbvu" path="res://scenes/mouse.tscn" id="2_rehh4"]
+
+[node name="MouseSpawner" type="Node2D" unique_id=1410826001]
+script = ExtResource("1_5ipi4")
+mouse_scene = ExtResource("2_rehh4")

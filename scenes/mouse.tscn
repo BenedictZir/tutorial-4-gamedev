@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://igqdvjngbvu"]
+
+[ext_resource type="Texture2D" uid="uid://5crq6bolbut8" path="res://assets/kenney_platformerpack/PNG/Enemies/mouse.png" id="1_5v7j2"]
+[ext_resource type="Script" uid="uid://mypnyubdypxx" path="res://scenes/mouse.gd" id="1_ouscy"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ouscy"]
+size = Vector2(39.5, 20.5)
+
+[node name="Mouse" type="RigidBody2D" unique_id=1431203028]
+contact_monitor = true
+max_contacts_reported = 10
+script = ExtResource("1_ouscy")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=445417349]
+position = Vector2(0, -35)
+scale = Vector2(0.6, 0.6)
+texture = ExtResource("1_5v7j2")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1045606765]
+position = Vector2(-3.5, -7)
+shape = SubResource("RectangleShape2D_ouscy")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

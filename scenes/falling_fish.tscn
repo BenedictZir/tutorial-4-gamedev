@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://vndehr6ncxge"]
+
+[ext_resource type="Texture2D" uid="uid://bivk5n8i3vnqc" path="res://assets/kenney_platformerpack/PNG/Enemies/fishBlue.png" id="1_8g1cx"]
+[ext_resource type="Script" uid="uid://cdrmnsgjvttnr" path="res://scenes/falling_fish.gd" id="1_yda4m"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_8g1cx"]
+radius = 31.0
+height = 108.0
+
+[node name="FallingFish" type="RigidBody2D" unique_id=584256841]
+contact_monitor = true
+max_contacts_reported = 10
+script = ExtResource("1_yda4m")
+
+[node name="FishBlue" type="Sprite2D" parent="." unique_id=207235325]
+rotation = 3.1415927
+texture = ExtResource("1_8g1cx")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=918025769]
+shape = SubResource("CapsuleShape2D_8g1cx")
+
+[connection signal="body_shape_entered" from="." to="." method="_on_body_shape_entered"]
