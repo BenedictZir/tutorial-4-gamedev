@@ -76,7 +76,7 @@ physics_layer_0/collision_layer = 1
 sources/0 = SubResource("TileSetAtlasSource_lrl65")
 sources/1 = SubResource("TileSetAtlasSource_76388")
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_dw26h"]
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_svatc"]
 resource_local_to_scene = true
 size = Vector2(1523, 490)
 
@@ -98,11 +98,11 @@ sceneName = "LoseScreen"
 
 [node name="CollisionShape2D" parent="LoseArea" index="0" unique_id=1845378064]
 position = Vector2(629.5, 0)
-shape = SubResource("RectangleShape2D_dw26h")
+shape = SubResource("RectangleShape2D_svatc")
 
 [node name="WinArea" parent="." unique_id=1730011231 instance=ExtResource("4_dw26h")]
 position = Vector2(1284, -52)
-sceneName = "WinScreen"
+sceneName = "level_2"
 
 [node name="FamiliarLookingRocket" type="Sprite2D" parent="WinArea" unique_id=469817746]
 position = Vector2(0, 4)
