@@ -1,0 +1,60 @@
+[gd_scene format=3 uid="uid://cs61nhs53gxp4"]
+
+[ext_resource type="Script" uid="uid://m16r7yamkqxq" path="res://scenes/level_select.gd" id="1_3shnc"]
+
+[node name="LevelSelect" type="Control" unique_id=747709379]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_3shnc")
+
+[node name="Background" type="ColorRect" parent="." unique_id=1284731211]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.255358, 0.6304283, 0.34865078, 1)
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=1956572520]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 40
+theme_override_constants/margin_top = 40
+theme_override_constants/margin_right = 40
+theme_override_constants/margin_bottom = 40
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer" unique_id=1001555497]
+layout_mode = 2
+theme_override_constants/separation = 128
+
+[node name="LevelSelect" type="Label" parent="MarginContainer/VBoxContainer" unique_id=1299991940]
+layout_mode = 2
+theme_override_font_sizes/font_size = 128
+text = "LEVEL SELECT"
+horizontal_alignment = 1
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/VBoxContainer" unique_id=475928821]
+layout_mode = 2
+theme_override_constants/separation = 24
+
+[node name="Level1" type="Button" parent="MarginContainer/VBoxContainer/VBoxContainer" unique_id=767749950]
+custom_minimum_size = Vector2(0, 128)
+layout_mode = 2
+text = "LEVEL 1"
+
+[node name="Level2" type="Button" parent="MarginContainer/VBoxContainer/VBoxContainer" unique_id=567940511]
+custom_minimum_size = Vector2(0, 128)
+layout_mode = 2
+text = "LEVEL 2"
+
+[connection signal="pressed" from="MarginContainer/VBoxContainer/VBoxContainer/Level1" to="." method="_on_level_1_pressed"]
+[connection signal="pressed" from="MarginContainer/VBoxContainer/VBoxContainer/Level2" to="." method="_on_level_2_pressed"]

@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://qt2eeo8scneg"]
+
+[ext_resource type="Script" uid="uid://dw1y47gbsmtsy" path="res://scenes/life_counter.gd" id="1_ywwlr"]
+
+[node name="LifeCounter" type="MarginContainer" unique_id=1360371971]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 30
+theme_override_constants/margin_bottom = 570
+script = ExtResource("1_ywwlr")
+
+[node name="Label" type="Label" parent="." unique_id=504964765]
+layout_mode = 2
+text = "Lives: 3"

@@ -15,9 +15,18 @@ compatibility/default_parent_skeleton_in_mesh_instance_3d=true
 [application]
 
 config/name="Tutorial 4 Template"
-run/main_scene="res://scenes/Level1.tscn"
+run/main_scene="uid://dvm6w1dnrftse"
 config/features=PackedStringArray("4.6")
 config/icon="res://icon.png"
+
+[autoload]
+
+Global="*uid://ejyxn6w3clbe"
+SceneManager="*uid://7uhei01675py"
+
+[gui]
+
+theme/custom_font="uid://dloj5b8t0lqpt"
 
 [input]
 
