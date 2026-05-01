@@ -7,7 +7,19 @@
 radius = 31.0
 height = 108.0
 
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_yda4m"]
+particle_flag_disable_z = true
+direction = Vector3(0, -1, 0)
+spread = 180.0
+initial_velocity_min = 30.0
+initial_velocity_max = 50.0
+gravity = Vector3(0, -100, 0)
+scale_min = 3.0
+scale_max = 6.0
+color = Color(0.3529412, 0.83137256, 0.9411765, 1)
+
 [node name="FallingFish" type="RigidBody2D" unique_id=584256841]
+gravity_scale = 0.5
 contact_monitor = true
 max_contacts_reported = 10
 script = ExtResource("1_yda4m")
@@ -18,5 +30,10 @@ texture = ExtResource("1_8g1cx")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=918025769]
 shape = SubResource("CapsuleShape2D_8g1cx")
+
+[node name="GPUParticles2D" type="GPUParticles2D" parent="." unique_id=89184374]
+position = Vector2(0, -48)
+amount = 12
+process_material = SubResource("ParticleProcessMaterial_yda4m")
 
 [connection signal="body_shape_entered" from="." to="." method="_on_body_shape_entered"]

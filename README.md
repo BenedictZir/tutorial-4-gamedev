@@ -21,3 +21,12 @@ Scene game_over.tscn saya buat dengan Colorrect untuk background, sebuah label b
 Yang terakhir, saya menambahkan sebuah scene Autoload bernama SceneManager untuk transisi simple yang smooth.
 Saya membuatnya dengan colorrect dan memberi animasi simple dengan memainkan modulate colorrectnya. 
 Saya mengganti semua get_tree.change_scene_to_file() di semua script menjadi SceneManager.change_scene() agar semua perpindahan scene menjadi smooth.
+
+# TUTORIAL 8
+Q: Bagaimana menurut kamu? Apakah updated movement system beserta partikel lari meningkatkan kualitas game? Tulis opinimu di dalam berkas README.md di root repositori pengerjaan tutorial 8.
+A: Menurut saya adanya particle ketika lari membuat gamenya terasa lebih polished, player juga sekarang tau kapan mereka sudah berada di max speednya. Kemudian untuk movement yang sekarang ada acceleration dan deceleration memang bagus karna movemnet jadi terasak tidak kaku, namun terkadang bisa jadi buruk karna acceleration/deceleration bisa menyebabkan movement jadi terasa licin. 
+
+Untuk balancing, karna spawner ini merupakan spawner yang saya buat sendiri (saya melanjutkan tutorial 4 dan 6, bukan dari template tutorial 8), spawnernya saya sudah buat bisa dilewati tidak seperti yang di template sehingga saya tidak merubah spawn intervalnya.
+Lalu untuk balancing selanjutnya, saya merasa falling fish terlalu cepat dan membuat levelnya susah karena spawn position nya juga random. sehingga saya menurunkan gravity scale dari falling fish menjadi 0.5 agar speed dia jatuh itu lebih lamban.
+
+Kemudian agar lebih polish lagi, saya menambahkan particle pada ikan yang menjadi seperti trail ketika dia jatuh.
